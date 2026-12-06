@@ -1,0 +1,541 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DDN School — личный кабинет Инны</title><style>
+:root{--ink:#172b44;--muted:#607187;--blue:#2456a6;--nav:#142943;--line:#dce4ec;--bg:#f4f7fa;--green:#177b66;--red:#b54443}*{box-sizing:border-box}body{margin:0;font:15px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}a{color:var(--blue)}.layout{min-height:100vh;display:grid;grid-template-columns:255px 1fr}.side{background:var(--nav);color:#e8f0fc;padding:27px 19px;position:sticky;top:0;height:100vh;overflow:auto}.brand{font-size:21px;font-weight:800;letter-spacing:-.7px;line-height:1.15}.brand small{display:block;color:#a8bed6;font-size:10px;letter-spacing:2px;margin-top:8px;text-transform:uppercase}.mark{width:37px;height:37px;background:#dce8f8;color:var(--nav);border-radius:11px;display:grid;place-items:center;font-size:21px;margin-bottom:12px}.navlabel{font-size:10px;color:#90a8c3;text-transform:uppercase;letter-spacing:1.5px;margin:25px 10px 6px}.nav button{display:block;width:100%;text-align:left;background:none;border:0;color:#dce7f5;border-radius:8px;padding:10px 12px;margin:3px 0;font-size:14px}.nav button.active,.nav button:hover{background:#2b4668;color:white}.nav button span{display:inline-block;width:25px;color:#b1c8e4}.sidefoot{color:#a8bed6;font-size:12px;margin:24px 10px}.main{max-width:1280px;width:100%;padding:27px 38px 60px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:25px}.crumb{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);font-weight:700}.tag{border:1px solid var(--line);border-radius:99px;background:white;padding:5px 12px;color:var(--muted);font-size:12px}.hero{background:linear-gradient(112deg,#18375d,#285889);border-radius:20px;padding:32px 36px;color:white;position:relative;overflow:hidden}.hero:after{content:'✦';position:absolute;right:5%;top:-90px;font-size:330px;color:#ffffff09;line-height:1;pointer-events:none}.hero h1{font-size:clamp(28px,4vw,47px);line-height:1.12;letter-spacing:-1.7px;max-width:740px;margin:12px 0}.hero p{color:#d5e4f7;max-width:650px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:750;color:#a8c3e8}.hero .btn{background:white;color:var(--nav);border-color:white}.hero .btn.alt{background:transparent;color:white;border-color:#86a8d0}.h2,h2{font-size:26px;letter-spacing:-.6px;margin:26px 0 10px;line-height:1.25}h3{margin:0 0 8px;font-size:18px}h1.page{font-size:36px;line-height:1.2;letter-spacing:-1px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 24px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:18px 0}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:21px;box-shadow:0 2px 6px #173a5805}.metric{font-size:34px;font-weight:800;letter-spacing:-1px;line-height:1.15}.small{font-size:13px;color:var(--muted)}.card p{margin:8px 0 13px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--blue);border-radius:9px;background:var(--blue);color:white;padding:10px 17px;font-weight:650;text-decoration:none;line-height:1.35}.btn.alt{background:white;color:var(--ink);border-color:var(--line)}.btn.good{background:#e8f5ef;color:var(--green);border-color:#b9dfcd}.btn.bad{background:#fff0ee;color:var(--red);border-color:#eac1bd}.btn.sm{padding:6px 10px;font-size:13px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.between{justify-content:space-between}.bar{height:8px;border-radius:10px;background:#e6edf4;overflow:hidden;margin:12px 0}.bar>i{height:100%;display:block;background:var(--green);border-radius:10px}.callout{border-left:3px solid #6b91c6;background:#edf3fb;padding:12px 16px;border-radius:0 9px 9px 0;margin:15px 0}.flash{text-align:center;padding:35px 20px;min-height:260px;display:flex;flex-direction:column;justify-content:center;gap:18px}.question{font-size:clamp(24px,3vw,35px);line-height:1.3;font-weight:700;letter-spacing:-.6px}.translation{font-size:19px;color:var(--muted)}.answer{font-size:20px;color:var(--green);background:#eff8f4;border-radius:8px;padding:14px}.field{width:100%;border:1px solid var(--line);border-radius:8px;background:white;padding:10px 12px;color:var(--ink)}.filter{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.filter>*{flex:1;min-width:170px}.listrow{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border-bottom:0}.checkrow{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}.checkrow input{margin-top:5px;accent-color:var(--green);width:18px;height:18px;flex:none}.checkrow.done{color:var(--muted)}.checkrow.done .checktext{text-decoration:line-through}.pill{font-size:12px;background:#eaf1fa;color:#345a8a;border-radius:20px;padding:4px 10px;display:inline-block}.option{display:block;width:100%;background:white;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:13px 15px;text-align:left;margin:8px 0}.option:hover{border-color:var(--blue)}.option.correct{background:#e9f6ef;border-color:#78bc9e}.option.wrong{background:#fff0ee;border-color:#da9893}.range{width:100%;accent-color:var(--blue)}.hidden{display:none!important}.note{font-size:12px;color:var(--muted)}.step{font-size:12px;color:var(--muted);font-weight:700}.week{margin-top:18px}.week h3{color:var(--blue)}.history{max-height:300px;overflow:auto}.menu{display:none}.kicker{color:var(--blue);font-weight:750;font-size:12px;letter-spacing:1px;text-transform:uppercase}.foot{margin-top:40px;padding-top:15px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}@media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:static;height:auto;padding:16px}.side .brand{display:inline-block}.mark,.sidefoot,.navlabel{display:none}.menu{display:inline-flex;float:right;background:none;color:white;border:1px solid #7790ac;border-radius:7px;padding:5px 10px}.nav{display:none;margin-top:15px}.nav.open{display:block}.main{padding:20px 16px 40px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:25px}}@media(max-width:530px){.grid,.grid.two{grid-template-columns:1fr}.top{flex-wrap:wrap}.card{padding:16px}.row .btn{flex-grow:1}.hero h1{font-size:34px}.flash{padding:22px 10px}.listrow{gap:6px}}@media print{.side,.top,.btn,.foot{display:none}.layout{display:block}.main{padding:0}.card{break-inside:avoid}.hero{background:white;color:black}.hero p{color:black}}
+.hero-dedication{position:absolute;right:36px;bottom:32px;font-size:22px;font-weight:700;letter-spacing:1px;line-height:1.2;color:inherit;z-index:1;pointer-events:none}@media(max-width:1100px){.hero-dedication{position:relative;right:auto;bottom:auto;display:block;text-align:right;margin-top:12px}}
+.metric small{font-size:17px;font-weight:600;color:var(--muted)} .hero .row{padding-right:115px}@media(max-width:1100px){.hero .row{padding-right:0}}
+</style></head><body><div class="layout"><aside class="side"><div class="mark">✦</div><div class="brand">DDN School<small>Личный кабинет Инны</small></div><button class="menu" onclick="document.querySelector('.nav').classList.toggle('open')">Меню</button><nav class="nav" id="nav"></nav><div class="sidefoot">Самостоятельный учебный проект.<br>Не является сайтом USCIS.</div></aside><main class="main"><div class="top"><span class="crumb" id="crumb">Учебный кабинет</span><span class="tag" id="storageLabel">● Локальный прогресс</span></div><div id="app"></div><footer class="foot">DDN School · Личный кабинет · Учебные материалы, не юридическая консультация. <a href="https://www.uscis.gov/citizenship" target="_blank" rel="noopener">USCIS ↗</a></footer></main></div><script>
+const raw = {
+'Приветствие / Small talk':`Good morning. How are you today?|Как вы сегодня?
+How are you feeling today?|Как вы себя чувствуете?
+How is your day going?|Как проходит день?
+Are you ready for your interview?|Вы готовы к интервью?
+Are you nervous?|Вы нервничаете?
+How did you get here today?|Как вы сюда добрались?
+Did you drive here?|Вы приехали за рулём?
+Who brought you here?|Кто вас привёз?
+Did you come by yourself?|Вы приехали одна?
+How long did it take to get here?|Сколько времени заняла дорога?
+Was there much traffic?|Были пробки?
+Did you have trouble finding our office?|Было трудно найти офис?
+Where did you park?|Где вы припарковались?
+How far do you live from here?|Как далеко вы живёте?
+What's the weather like outside?|Какая погода на улице?
+What did you do this morning?|Что вы делали утром?
+Did you work today?|Вы сегодня работали?
+Did you take the day off?|Вы взяли выходной?
+Have you been here before?|Вы уже бывали здесь?
+Is anyone waiting for you outside?|Кто-нибудь ждёт вас снаружи?
+Are you comfortable?|Вам удобно?
+Can you hear me clearly?|Вы меня хорошо слышите?`,
+'Инструкции / Instructions':`Please follow me.|Следуйте за мной.
+Come on in.|Проходите.
+Close the door behind you, please.|Закройте дверь за собой.
+Please remain standing.|Пока не садитесь.
+Raise your right hand.|Поднимите правую руку.
+You may lower your hand.|Можете опустить руку.
+Have a seat.|Присаживайтесь.
+Put your belongings on the chair.|Положите вещи на стул.
+May I see your Green Card?|Покажите грин-карту.
+Let me see your identification.|Покажите удостоверение личности.
+Hand me your passport, please.|Передайте паспорт.
+Take out your driver's license.|Достаньте водительские права.
+Look at the screen.|Посмотрите на экран.
+Read this sentence out loud.|Прочитайте предложение вслух.
+Write down what I say.|Запишите то, что я скажу.
+Please review the information.|Проверьте информацию.
+Scroll down.|Прокрутите вниз.
+Sign your name here.|Распишитесь здесь.
+Check the spelling of your name.|Проверьте написание имени.
+Make sure everything is correct.|Убедитесь, что всё правильно.
+Press the button.|Нажмите кнопку.
+Wait here for a moment.|Подождите здесь немного.`,
+'Присяга / Oath':`Do you swear or affirm that you will tell the truth, the whole truth, and nothing but the truth?|Клянётесь или подтверждаете, что будете говорить только правду?
+Do you promise to tell the truth?|Обещаете говорить правду?
+Do you understand that you are under oath?|Вы понимаете, что находитесь под присягой?
+Do you understand why you are here today?|Вы понимаете, почему вы здесь?
+What is the purpose of your appointment?|Какова цель вашего визита?`,
+'Личные данные / Personal information':`What is your full legal name?|Каково ваше полное официальное имя?
+What is your first name?|Как ваше имя?
+What is your last name?|Как ваша фамилия?
+Do you have a middle name?|У вас есть второе имя?
+Could you spell your last name?|Произнесите фамилию по буквам.
+Have you ever used any other names?|Вы использовали другие имена?
+What was your maiden name?|Какая у вас девичья фамилия?
+What is your date of birth?|Какая дата рождения?
+When were you born?|Когда вы родились?
+Where were you born?|Где вы родились?
+What country were you born in?|В какой стране вы родились?
+What is your country of citizenship?|Гражданкой какой страны вы являетесь?
+How old are you?|Сколько вам лет?
+What is your nationality?|Какова ваша государственная принадлежность?
+What is your A-number?|Какой ваш иммиграционный номер?
+What is your phone number?|Какой ваш телефон?
+What is your email address?|Какой ваш email?
+Would you like to change your legal name?|Хотите изменить официальное имя?
+Is your name spelled correctly?|Ваше имя правильно написано?`,
+'Иммиграция / Immigration':`When did you first come to the United States?|Когда впервые приехали в США?
+Why did you come to the United States?|Почему приехали в США?
+How did you enter the United States?|Как вы въехали в США?
+What type of visa did you have?|Какого типа была ваша виза?
+Who sponsored you?|Кто был спонсором?
+When did you become a permanent resident?|Когда стали постоянным резидентом?
+When did you get your Green Card?|Когда получили грин-карту?
+How did you obtain your Green Card?|На каком основании получили грин-карту?
+How long have you been a permanent resident?|Как долго вы постоянный резидент?
+Have you ever lost your Green Card?|Вы теряли грин-карту?
+Have you ever renewed your Green Card?|Вы обновляли грин-карту?
+Have you ever had any immigration problems?|Были иммиграционные проблемы?
+Have you ever overstayed a visa?|Превышали разрешённый срок пребывания?
+Have you ever been denied a visa?|Вам отказывали в визе?
+Have you applied for U.S. citizenship before?|Вы раньше подавали на гражданство?
+On what basis are you applying for citizenship?|На каком основании подаёте на гражданство?
+Why do you want to become a U.S. citizen?|Почему хотите стать гражданкой США?
+What is your resident-since date?|С какой даты вы резидент?`,
+'Адрес / Residence':`Where do you live?|Где живёте?
+What is your current home address?|Какой текущий адрес?
+What is your ZIP code?|Какой почтовый индекс?
+How long have you lived at this address?|Как долго живёте по этому адресу?
+When did you move there?|Когда переехали туда?
+Do you rent or own your home?|Арендуете жильё или владеете им?
+Who do you live with?|С кем живёте?
+Where did you live before that?|Где жили раньше?
+What was your previous address?|Какой был предыдущий адрес?
+Why did you move?|Почему переехали?
+Have you lived in any other states?|Жили в других штатах?
+Is your mailing address the same as your home address?|Почтовый и домашний адрес совпадают?
+Have you moved since you filed your application?|Переезжали после подачи заявления?
+Have you lived outside the United States since becoming a permanent resident?|Жили за пределами США после получения статуса резидента?
+Are you planning to move?|Планируете переезд?`,
+'Работа / Employment':`Are you currently employed?|Вы сейчас трудоустроены?
+Do you work?|Вы работаете?
+What do you do for a living?|Чем зарабатываете на жизнь?
+What is your occupation?|Какая ваша профессия?
+Where do you work?|Где работаете?
+Who is your employer?|Кто ваш работодатель?
+What is your job title?|Какая должность?
+What are your job duties?|Какие обязанности?
+How long have you worked there?|Как долго там работаете?
+When did you start working there?|Когда начали там работать?
+Do you work full-time or part-time?|Полный или неполный день?
+What is your work schedule?|Какой график работы?
+Where did you work before?|Где работали раньше?
+Why did you leave your previous job?|Почему ушли с предыдущей работы?
+Have you ever been unemployed?|Вы когда-либо были безработной?
+How do you support yourself financially?|Как обеспечиваете себя финансово?
+Are you self-employed?|Работаете на себя?
+Do you own a business?|У вас есть бизнес?
+Are you retired?|Вы на пенсии?
+Are you currently studying?|Вы сейчас учитесь?
+Did you attend school in the United States?|Учились в США?
+Where did you learn English?|Где учили английский?
+Have you taken any citizenship classes?|Посещали курсы подготовки к гражданству?`,
+'Семья / Family':`What is your marital status?|Какое семейное положение?
+Are you married?|Вы замужем?
+How many times have you been married?|Сколько раз были замужем?
+What is your spouse's full name?|Полное имя супруга?
+When did you get married?|Когда поженились?
+Where did you get married?|Где поженились?
+How long have you been married?|Как долго в браке?
+Is your spouse a U.S. citizen?|Супруг гражданин США?
+Was your spouse born in the United States?|Супруг родился в США?
+When did your spouse become a U.S. citizen?|Когда супруг получил гражданство?
+Has your spouse been married before?|Супруг раньше состоял в браке?
+Have you ever been divorced?|Вы когда-либо разводились?
+When did your previous marriage end?|Когда закончился предыдущий брак?
+Do you and your spouse live together?|Живёте вместе с супругом?
+Have you ever been separated?|Жили раздельно?
+Do you have children?|Есть дети?
+How many children do you have?|Сколько детей?
+How old are your children?|Сколько лет детям?
+Where were your children born?|Где родились дети?
+Where do your children live?|Где живут дети?
+Are your children U.S. citizens?|Дети граждане США?
+Do you have children from a previous marriage?|Есть дети от предыдущего брака?
+Do you pay child support?|Платите алименты?
+Are your parents U.S. citizens?|Родители граждане США?
+Where do your parents live?|Где живут родители?`,
+'Гражданство по браку / Marriage basis':`How did you meet your spouse?|Как познакомились с супругом?
+When did you first meet?|Когда впервые встретились?
+Who proposed?|Кто сделал предложение?
+Where was your wedding?|Где была свадьба?
+Who attended your wedding?|Кто был на свадьбе?
+What does your spouse do for a living?|Кем работает супруг?
+Where does your spouse work?|Где работает супруг?
+What is your spouse's date of birth?|Дата рождения супруга?
+Do you have a joint bank account?|Есть совместный банковский счёт?
+Do you file your taxes jointly?|Подаёте совместную декларацию?
+Whose name is on the lease or mortgage?|На чьё имя аренда или ипотека?
+What bills do you share?|Какие счета оплачиваете вместе?
+Have you traveled together?|Путешествовали вместе?
+Have you ever lived apart?|Когда-либо жили отдельно?
+Are you still living in a marital union?|Продолжаете жить в супружеском союзе?`,
+'Поездки / Travel':`Have you traveled outside the United States?|Выезжали за пределы США?
+How many trips have you taken abroad in the last five years?|Сколько поездок было за последние пять лет?
+How many trips have you taken abroad in the last three years?|Сколько поездок было за последние три года?
+When was your last trip abroad?|Когда последняя поездка?
+Where did you go?|Куда ездили?
+Why did you travel there?|Почему ездили туда?
+How long were you there?|Как долго там были?
+When did you leave the United States?|Когда покинули США?
+When did you return?|Когда вернулись?
+Who did you travel with?|С кем путешествовали?
+What was your longest trip abroad?|Самая длительная поездка?
+Have you ever been outside the U.S. for more than six months?|Были за границей более шести месяцев?
+Have you ever stayed abroad for a year or longer?|Были за границей год или дольше?
+Did you work while you were abroad?|Работали за границей?
+Did you maintain a home in the United States?|Сохраняли жильё в США?
+Have you traveled since you submitted your N-400?|Путешествовали после подачи N-400?
+Do you have any upcoming international trips?|Есть запланированные поездки?`,
+'Налоги / Taxes':`Do you file your taxes every year?|Подаёте декларацию каждый год?
+Have you ever failed to file a required tax return?|Когда-либо не подавали обязательную декларацию?
+Do you owe any taxes?|Есть налоговая задолженность?
+Do you have any overdue federal, state, or local taxes?|Есть просроченные налоги?
+Have you ever claimed to be a nonresident on your tax returns?|Указывали себя нерезидентом в декларации?
+Have you ever failed to pay your taxes?|Когда-либо не уплачивали налоги?
+Do you file jointly with your spouse?|Подаёте совместную декларацию?
+Are you on a payment plan with the IRS?|Есть план выплаты задолженности IRS?`,
+'Голосование / Voting':`Have you ever claimed to be a U.S. citizen?|Заявляли когда-либо, что вы гражданка США?
+Have you ever registered to vote in the United States?|Регистрировались для голосования в США?
+Have you ever voted in a U.S. election?|Голосовали на выборах США?
+Have you ever applied for a U.S. passport?|Подавали на паспорт США?
+Have you ever told anyone that you were a U.S. citizen?|Говорили кому-либо, что вы гражданка США?`,
+'Организации / Security':`Have you ever been a member of any organization?|Состояли в какой-либо организации?
+Have you ever belonged to a political party?|Состояли в политической партии?
+Have you ever been a member of the Communist Party?|Состояли в коммунистической партии?
+Have you ever been associated with a totalitarian party?|Были связаны с тоталитарной партией?
+Have you ever supported a terrorist organization?|Поддерживали террористическую организацию?
+Have you ever advocated the violent overthrow of a government?|Выступали за насильственное свержение правительства?
+Have you ever persecuted anyone?|Подвергали кого-либо преследованию?
+Have you ever participated in genocide?|Участвовали в геноциде?
+Have you ever tortured anyone?|Подвергали кого-либо пыткам?
+Have you ever intentionally harmed another person?|Намеренно причиняли вред другому человеку?
+Have you ever received military or weapons training?|Проходили военную или оружейную подготовку?
+Have you ever served in the military?|Служили в армии?
+Have you ever worked in a prison or detention facility?|Работали в тюрьме или месте содержания под стражей?
+Have you ever been a member of an armed group?|Состояли в вооружённой группе?
+Have you ever helped recruit child soldiers?|Содействовали вербовке детей-солдат?`,
+'Правонарушения / Criminal history':`Have you ever committed a crime?|Совершали преступление?
+Have you ever been arrested?|Вас арестовывали?
+Have you ever been detained by the police?|Вас задерживала полиция?
+Have you ever received a citation?|Получали официальное уведомление о нарушении?
+Have you ever received a traffic ticket?|Получали штраф за нарушение ПДД?
+Have you ever been charged with a crime?|Вам предъявляли обвинение?
+Have you ever been convicted of a crime?|Вас признавали виновной?
+Have you ever appeared in court?|Являлись в суд?
+Have you ever been on probation?|Были под надзором на испытательном сроке?
+Have you ever been on parole?|Освобождались условно-досрочно?
+Have you ever been in jail?|Были в тюрьме?
+Have you ever committed a crime for which you were not arrested?|Совершали преступление, за которое вас не арестовали?
+Have you ever had a criminal record expunged?|Вашу судимость удаляли из реестра?
+Have you ever driven under the influence?|Управляли автомобилем в состоянии опьянения?
+Have you ever been involved in domestic violence?|Были участницей ситуации, связанной с домашним насилием?`,
+'Добропорядочность / Good moral character':`Have you ever been a habitual drunkard?|Страдали хроническим пьянством?
+Have you ever engaged in prostitution?|Занимались проституцией?
+Have you ever sold illegal drugs?|Продавали запрещённые наркотики?
+Have you ever been involved in illegal gambling?|Участвовали в незаконных азартных играх?
+Have you ever been married to more than one person at the same time?|Состояли одновременно в нескольких браках?
+Have you ever married someone to obtain an immigration benefit?|Вступали в брак ради иммиграционной льготы?
+Have you ever helped someone enter the United States illegally?|Помогали кому-либо незаконно въехать в США?
+Have you ever failed to support your dependents?|Не выполняли обязанности по содержанию иждивенцев?
+Have you ever given false information to a government official?|Сообщали ложную информацию госслужащему?
+Have you ever lied to obtain an immigration benefit?|Лгали для получения иммиграционной льготы?
+Have you ever submitted fraudulent documents?|Подавали поддельные документы?`,
+'Выдворение / Removal':`Have you ever been deported from the United States?|Вас депортировали из США?
+Have you ever been removed from the United States?|Вас принудительно выдворяли из США?
+Have you ever been placed in removal proceedings?|В отношении вас начинали процедуру выдворения?
+Have you ever been ordered deported?|Выносилось решение о депортации?
+Have you ever appeared before an immigration judge?|Являлись перед иммиграционным судьёй?
+Have you ever received a notice to appear in immigration court?|Получали повестку в иммиграционный суд?`,
+'Конституция и верность / Allegiance':`Do you support the Constitution of the United States?|Поддерживаете Конституцию США?
+Do you support the form of government of the United States?|Поддерживаете форму управления США?
+Do you understand the Oath of Allegiance?|Понимаете присягу на верность?
+Are you willing to take the Oath of Allegiance?|Готовы принести присягу на верность?
+Are you willing to bear arms on behalf of the United States if required by law?|Готовы носить оружие от имени США, если потребует закон?
+Are you willing to perform noncombatant service in the U.S. Armed Forces if required by law?|Готовы нести небоевую службу, если потребует закон?
+Are you willing to perform work of national importance under civilian direction if required by law?|Готовы выполнять работу государственной важности под гражданским руководством, если потребует закон?
+Are you willing to obey the laws of the United States?|Готовы соблюдать законы США?
+Do you understand the responsibilities of U.S. citizenship?|Понимаете обязанности гражданина США?`,
+'Неожиданные вопросы / Follow-ups':`What do you like about living in the United States?|Что нравится в жизни в США?
+What do you like about your neighborhood?|Что нравится в вашем районе?
+What do you usually do on weekends?|Что обычно делаете по выходным?
+How do you celebrate Thanksgiving?|Как празднуете День благодарения?
+What are your plans for the future?|Какие планы на будущее?
+What would you like to do after becoming a U.S. citizen?|Что хотели бы делать после получения гражданства?
+Do you have relatives in your home country?|Есть родственники в родной стране?
+How often do you visit your relatives?|Как часто посещаете родственников?
+Do you speak English at work?|Говорите по-английски на работе?
+What language do you speak at home?|На каком языке говорите дома?
+How long have you been studying English?|Как долго изучаете английский?
+How did you prepare for today's interview?|Как готовились к интервью?
+Who helped you prepare for the citizenship test?|Кто помогал готовиться?
+Who helped you complete your N-400 application?|Кто помог заполнить N-400?
+Did you complete this application yourself?|Вы сами заполнили заявление?
+Did you read the application before signing it?|Прочитали заявление перед подписанием?
+Did you understand everything on your application?|Всё понимали в заявлении?
+Did anyone translate the application for you?|Кто-либо переводил заявление?
+Is all the information in your application correct?|Вся информация в заявлении верна?
+Has anything changed since you submitted your application?|Что-то изменилось после подачи?
+Is there anything you would like to add?|Хотите что-нибудь добавить?
+Is there anything you would like to correct?|Хотите что-нибудь исправить?
+Do you have any questions for me?|У вас есть вопросы ко мне?
+Since when?|С каких пор?
+For how long?|Как долго?
+What about before that?|А до этого?
+Anyone else?|Кто-то ещё?
+Could you explain what happened?|Можете объяснить, что произошло?`};
+const bank=Object.entries(raw).flatMap(([group,rows],g)=>rows.split('\n').map((r,i)=>{let [en,ru]=r.split('|');return {id:`q${g}-${i}`,group,en,ru}}));
+const vocabRaw=`Ever|Когда-либо|At any time in your life.
+Current|Текущий|Now.
+Former|Бывший|Previous.
+Legal name|Официальное имя|Your official name.
+Maiden name|Девичья фамилия|Your last name before marriage.
+Spouse|Супруг|Husband or wife.
+Widowed|Вдова/вдовец|Your husband or wife has died.
+Dependent|Иждивенец|Someone who depends on your support.
+Residence|Место проживания|The place where you live.
+Abroad|За границей|In another country.
+Departure|Отъезд|Leaving a place.
+Arrival|Прибытие|Coming to a place.
+Permanent resident|Постоянный резидент|A person with lawful permanent resident status.
+Naturalization|Натурализация|The process of becoming a citizen.
+Employer|Работодатель|A person or company you work for.
+Occupation|Профессия|Your type of work.
+Unemployed|Безработный|Not having a job.
+Tax return|Налоговая декларация|A form reporting income and taxes.
+Overdue|Просроченный|Not paid or done on time.
+Owe|Быть должным|To have money you must pay.
+Claim|Заявлять|To say something is true.
+Register|Регистрироваться|To officially sign up.
+Detained|Задержанный|Held by the authorities.
+Arrested|Арестованный|Taken into custody by police.
+Citation|Уведомление о нарушении|An official notice of a violation.
+Charged|Обвинённый|Formally accused of a crime.
+Convicted|Признанный виновным|Found guilty of a crime.
+Probation|Испытательный срок|Court-ordered supervision.
+Parole|Условно-досрочное освобождение|Supervised release from prison.
+Expunged|Удалённый из реестра|Removed from a criminal record under law.
+Offense|Правонарушение|An act that breaks the law.
+Fraud|Мошенничество|Dishonesty for an unlawful benefit.
+False|Ложный|Not true.
+Misrepresentation|Искажение фактов|Giving false or misleading information.
+Deportation|Депортация|Being officially forced to leave a country.
+Persecute|Преследовать|To mistreat people because of who they are or what they believe.
+Genocide|Геноцид|Acts intended to destroy a protected group.
+Torture|Пытки|Intentionally causing severe pain or suffering.
+Advocate|Выступать за|To publicly support something.
+Overthrow|Свергнуть|To remove a government from power.
+Terrorism|Терроризм|Violence or threats used to intimidate or coerce.
+Habitual|Систематический|Happening regularly.
+Smuggling|Контрабанда|Moving people or goods illegally.
+Polygamy|Многобрачие|Being married to multiple people at once.
+Allegiance|Верность|Loyalty.
+Oath|Присяга|A serious promise.
+Swear|Клясться|To make a serious promise.
+Bear arms|Носить оружие|To carry weapons in service.
+Noncombatant|Небоевой|Not directly involved in fighting.
+Civilian|Гражданское лицо|Someone not in the military.
+Willing|Готовый|Ready to do something.
+Required by law|Требуемый законом|Something the law requires.
+Constitution|Конституция|The fundamental law of the country.`;
+const vocab=vocabRaw.split('\n').map((r,i)=>{let [en,ru,answer]=r.split('|');return {id:'v'+i,en,ru,answer,group:'Vocabulary'}});
+const phrases=`Could you repeat the question, please?|Не могли бы вы повторить вопрос?
+Could you speak a little more slowly, please?|Говорите немного медленнее, пожалуйста.
+Could you rephrase the question, please?|Переформулируйте вопрос, пожалуйста.
+I'm sorry, I didn't understand the question.|Извините, я не поняла вопрос.
+What does that word mean?|Что означает это слово?
+Could you explain what you mean?|Объясните, что имеете в виду.
+Could you give me a moment, please?|Дайте немного времени.
+Let me think for a moment.|Дайте подумать.
+I don't remember the exact date.|Не помню точную дату.
+I believe it was in May.|Кажется, это было в мае.
+May I check my documents?|Могу посмотреть документы?
+I'm sorry, I misunderstood the question.|Я неправильно поняла вопрос.
+I'd like to correct my answer.|Я хотела бы исправить ответ.
+There has been a change since I filed my application.|После подачи заявления произошло изменение.
+Yes, that's correct.|Да, всё верно.
+No, that's not correct.|Нет, это неверно.`.split('\n').map(r=>r.split('|'));
+const reading=`Who was George Washington?|Who was Abraham Lincoln?|Who was the first President?|What is the capital of the United States?|Where does the President live?|Who can vote?|What are the colors of the American flag?|How many states are in the United States?|When is Independence Day?|When is Presidents' Day?|What is the largest state?|Who lives in the White House?|What country is north of the United States?|What country is south of the United States?|What do we pay to the government?|When do we celebrate Thanksgiving?|Who elects Congress?|What is the right to vote?|Where is the Statue of Liberty?|What state has the most people?`.split('|');
+const writing=`Washington was the first President.|The President lives in the White House.|Citizens can vote.|We pay taxes.|The United States has fifty states.|Alaska is the largest state.|Canada is north of the United States.|Mexico is south of the United States.|Independence Day is in July.|Thanksgiving is in November.|Presidents' Day is in February.|Congress meets in Washington, D.C.|The flag is red, white, and blue.|Washington, D.C., is the capital.|Lincoln was President during the Civil War.|Citizens have the right to vote.|California has the most people.|The United States is a country.|Congress makes laws.|The people elect Congress.`.split('|');
+const weeks=[["Старт и понимание речи", ["Диагностическое интервью: Small Talk, инструкции, присяга, исходная оценка. Civics 1–8.", "Личные данные, даты, числа, алфавит; Green Card и иммиграционная история. Civics 9–16.", "Аудиокарточки, чтение и диктант, повторение Civics 1–16."]], ["Брак и совместная жизнь", ["История знакомства, свадьба, супруг и его гражданство. Civics 17–24.", "Совместное проживание, семейные финансы, налоги и документы по браку. Civics 25–32.", "Пробное интервью по браку: неожиданные уточнения, хронология отношений."]], ["Биография и поездки", ["Адреса в Пенсильвании, работа, образование и семья. Civics 33–40.", "Все поездки, даты выезда и возвращения; изменения после N-400. Civics 41–48.", "Повторение биографии без подсказок, аудио и диктант."]], ["N-400: налоги и правонарушения", ["Налоги, голосование, заявления о гражданстве; различие ever / current. Civics 49–56.", "Аресты, штрафы, суды, юридические термины; только правдивые ответы. Civics 57–64.", "Промежуточное Mock Interview и контрольный Civics Test из изученных тем."]], ["N-400: безопасность и добропорядочность", ["Организации, военная служба, безопасность, иммиграционные нарушения. Civics 65–72.", "Good Moral Character, поддержка семьи, достоверность сведений. Civics 73–80.", "Юридический словарь: объяснения простым английским; повторение ошибок."]], ["Присяга и разговорный английский", ["Конституция и Oath of Allegiance; понимание смысла, а не механические Yes. Civics 81–88.", "Переформулировки N-400, уточняющие вопросы, исправление неверной информации. Civics 89–96.", "Пробное интервью в естественном темпе, чтение и письмо."]], ["Полные пробные интервью", ["Mock Interview: брак, биография и N-400 в случайном порядке. Civics 97–104.", "Civics 105–112, актуальные ответы для Пенсильвании, Reading & Writing.", "Полное интервью без русского языка; разбор ошибок после завершения."]], ["Финальная проверка", ["Civics 113–120, сверка N-400, изменения после подачи, документы.", "Civics 121–128, полный пробный экзамен и контроль всех обязательных частей.", "Финальное интервью без подсказок; точечное повторение, проверка документов."]]];
+const plan=weeks.flatMap(w=>w[1]);
+const requiredCount=16; const planVersion=2;
+const docs=['Приглашение USCIS','Green Card','Удостоверение личности','Действующие и прошлые паспорта и проездные документы','Копия поданной N-400 для подготовки','Актуальная история поездок','Изменения после подачи анкеты','Налоговые документы (если нужны)','Свидетельства о браке и разводе (если применимо)','Доказательства гражданства супруга (если применимо)','Доказательства совместной жизни (если применимо)','Судебные и полицейские документы (если применимо)','Документы, запрошенные USCIS','Необходимые заверенные переводы'];
+const criteria=[['Понимание речи',15],['Инструкции',5],['Биография',15],['Переформулировки N-400',20],['Юридическая лексика',15],['Civics',20],['Reading',5],['Writing',5]];
+const civicsRaw=`What is the highest law in the United States?|The Constitution.
+What is the main purpose of the Constitution?|It establishes the government and protects basic rights.
+Which three words open the Constitution?|We the People.
+What is a constitutional amendment?|A change or addition to the Constitution.
+What is the name for amendments one through ten?|The Bill of Rights.
+Name a freedom protected by the First Amendment.|Freedom of speech; religion; press; assembly; petitioning the government.
+How many constitutional amendments are there?|27.
+What did the Declaration of Independence announce?|Independence from Great Britain.
+Name two rights mentioned in the Declaration of Independence.|Life and liberty (also pursuit of happiness).
+What does religious freedom allow people to do?|Practice any religion or no religion.
+What type of economy does the U.S. have?|A market economy / capitalist economy.
+What does the rule of law mean?|Everyone must obey the law; no one is above it.
+Name the three branches of the federal government.|Legislative, executive, judicial.
+What keeps one branch from becoming too powerful?|Checks and balances / separation of powers.
+Who leads the executive branch?|The President.
+Which branch makes federal laws?|The legislative branch / Congress.
+Which two chambers make up Congress?|The Senate and House of Representatives.
+How many U.S. senators are there?|100.
+How long is a senator's term?|Six years.
+How many voting members are in the House of Representatives?|435.
+How long is a U.S. representative's term?|Two years.
+Whom does a U.S. senator represent?|All the people of the senator's state.
+Why do some states have more representatives than others?|Because they have larger populations.
+How long is one presidential term?|Four years.
+In what month is the presidential election held?|November.
+Who takes office if the President can no longer serve?|The Vice President.
+Who is next if neither the President nor Vice President can serve?|The Speaker of the House.
+Who commands the U.S. armed forces?|The President.
+Who signs federal bills into law?|The President.
+Who may veto a bill passed by Congress?|The President.
+What is the Cabinet's role?|To advise the President.
+Name two Cabinet-level positions.|Secretary of State and Secretary of Defense (other Cabinet positions may qualify).
+What is the function of the judicial branch?|Review and interpret laws; resolve disputes; determine constitutionality.
+What is the highest court in the country?|The Supreme Court.
+How many seats are on the Supreme Court?|Nine.
+Name a power of the federal government.|Print money; declare war; create an army; make treaties.
+Name a power generally reserved to states.|Provide schooling; issue driver's licenses; provide police protection.
+Name two rights of people living in the United States.|Freedom of speech and religion (other constitutional rights may qualify).
+Name a civic responsibility specific to U.S. citizens.|Serve on a jury or vote in a federal election.
+What is the minimum voting age for presidential elections?|18.
+Name two ways to participate in American democracy.|Vote and contact elected officials (other ways may qualify).
+What is the usual federal individual income tax filing deadline?|April 15 (subject to deadline adjustments).
+What age range is generally subject to Selective Service registration for men?|18 through 25.
+Name a reason early colonists came to America.|Religious freedom or economic opportunity.
+Who lived in North America before European settlers arrived?|Native Americans / American Indians.
+Which people were brought from Africa and enslaved?|Africans / people from Africa.
+Give one reason the colonists fought British rule.|Taxation without representation; lack of self-government.
+Who principally drafted the Declaration of Independence?|Thomas Jefferson.
+On what date was the Declaration of Independence adopted?|July 4, 1776.
+Name three of the original thirteen states.|Virginia, New York, Massachusetts (any three of the original states).
+In what year was the U.S. Constitution written?|1787.
+Name an author of the Federalist Papers.|James Madison, Alexander Hamilton, or John Jay.
+Name one achievement of Benjamin Franklin.|U.S. diplomat; helped write the Declaration; first Postmaster General.
+Who is known as the Father of Our Country?|George Washington.
+Who was the first U.S. President?|George Washington.
+What land did the U.S. purchase from France in 1803?|The Louisiana Territory.
+Name a war involving the U.S. in the nineteenth century.|War of 1812; Mexican-American War; Civil War; Spanish-American War.
+What was the war between the Northern and Southern states called?|The Civil War.
+Name one cause of the Civil War.|Slavery (also economic reasons or states' rights).
+Name one major achievement of Abraham Lincoln.|Preserved the Union; led the U.S. during the Civil War; issued the Emancipation Proclamation.
+What did the Emancipation Proclamation do?|Declared enslaved people in rebelling Confederate areas free.
+What cause did Susan B. Anthony champion?|Women's rights, especially voting rights.
+Name a war involving the U.S. in the twentieth century.|World War I; World War II; Korean War; Vietnam War; Gulf War.
+Who was President during World War I?|Woodrow Wilson.
+Who was President during most of the Great Depression and World War II?|Franklin D. Roosevelt.
+Which three major Axis powers fought the U.S. in World War II?|Germany, Italy, Japan.
+In which war did Dwight Eisenhower serve as a general?|World War II.
+What was a central U.S. concern during the Cold War?|Communism.
+What movement worked to end racial discrimination?|The civil rights movement.
+What did Martin Luther King Jr. work for?|Civil rights and equality.
+Name a federally recognized American Indian tribe.|Navajo, Cherokee, or another federally recognized tribe.
+What ocean lies off the U.S. West Coast?|Pacific Ocean.
+What ocean lies off the U.S. East Coast?|Atlantic Ocean.
+Name a U.S. territory.|Puerto Rico; Guam; U.S. Virgin Islands; American Samoa; Northern Mariana Islands.
+Name a state bordering Mexico.|California, Arizona, New Mexico, or Texas.
+Name a state bordering Canada.|Alaska, Washington, New York, Maine (among others).
+What is the national capital?|Washington, D.C.
+Where is the Statue of Liberty located?|Liberty Island / New York Harbor.
+What do the thirteen stripes on the U.S. flag represent?|The original thirteen colonies.
+What do the fifty stars represent?|The fifty states.
+What is the U.S. national anthem called?|The Star-Spangled Banner.
+When is Independence Day?|July 4.
+Name two U.S. federal holidays.|Thanksgiving and Christmas (other federal holidays qualify).
+Which amendment ended slavery?|The Thirteenth Amendment.
+Which amendment gave women the constitutional right to vote?|The Nineteenth Amendment.
+What is the purpose of the Tenth Amendment?|Powers not delegated to the federal government are reserved to the states or the people.
+What is the name of the first U.S. national constitution before the current Constitution?|The Articles of Confederation.
+What is one reason the U.S. entered World War II?|Japan attacked Pearl Harbor.
+What was the Great Depression?|A severe and prolonged economic downturn.
+What is the purpose of Memorial Day?|Honor military personnel who died while serving.
+What is the purpose of Veterans Day?|Honor U.S. military veterans.`;
+const civics=civicsRaw.split('\n').map((r,i)=>{let [en,answer]=r.split('|');return {id:'c'+i,en,answer,group:'Civics'}});
+const dynamic=[['president','Who is the President of the United States now?'],['vp','Who is the Vice President now?'],['senator','Who is one of your state’s U.S. senators now?'],['rep','Who is your U.S. representative?'],['gov','Who is your state’s governor now?'],['capital','What is the capital of your state?'],['speaker','Who is the Speaker of the House now?'],['chief','Who is the Chief Justice of the United States now?'],['party','What is the political party of the President now?']];
+const marriageExtra=`When did your spouse become a U.S. citizen?|Когда супруг стал гражданином США?
+Was your spouse a U.S. citizen when you got married?|Супруг был гражданином США на момент свадьбы?
+When did you start living together?|Когда вы начали жить вместе?
+Have you lived together throughout the last three years?|Вы жили вместе все последние три года?
+Where did you and your spouse live during the last three years?|Где вы жили с супругом последние три года?
+Have you ever lived at separate addresses? If so, why?|Вы жили по разным адресам? Если да, почему?
+Is your spouse still a U.S. citizen?|Супруг по-прежнему гражданин США?
+Are you still legally married?|Вы всё ещё официально в браке?
+Has your marital situation changed since you filed your application?|Изменилось ли семейное положение после подачи заявления?
+Has either of you filed for divorce or legal separation?|Кто-нибудь из вас подавал на развод или юридическое раздельное проживание?
+How do you divide household expenses?|Как распределяете бытовые расходы?
+What did you bring to show that you live together?|Какие доказательства совместного проживания вы принесли?
+Have you filed joint tax returns for the last three years?|Подавали совместные налоговые декларации за последние три года?
+Does your spouse have children from a previous marriage?|У супруга есть дети от предыдущего брака?
+When did your spouse's previous marriage end?|Когда закончился предыдущий брак супруга?
+What did you and your spouse do last weekend?|Что вы с супругом делали в прошлые выходные?
+How do you usually spend time together?|Как обычно проводите время вместе?
+What is your spouse's usual work schedule?|Какой обычный график работы супруга?
+Did your spouse sponsor your Green Card?|Супруг был спонсором вашей грин-карты?
+Was your Green Card conditional when you first received it?|Ваша первая грин-карта была условной?
+Did you file Form I-751 to remove conditions on residence?|Подавали I-751 для снятия условий проживания?
+Is your I-751 still pending?|Заявление I-751 ещё рассматривается?
+Have you ever lived anywhere in Pennsylvania other than your current city?|Жили ли в другом городе Пенсильвании?
+What county do you live in?|В каком округе вы живёте?
+How long have you lived in Pennsylvania?|Как долго живёте в Пенсильвании?`;
+marriageExtra.split('\n').forEach((r,i)=>{let [en,ru]=r.split('|');bank.push({id:'m'+i,en,ru,group:'Гражданство по браку / Marriage basis'})});
+
+</script><script>
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='ddn-school-inna-student-v1'; let S={planVersion:2,done:[],docs:[],marks:{},history:[],scores:criteria.map(()=>0),profile:{filed:'2026-07-13',interview:'',rep:'',president:'',vp:'',speaker:'',chief:'',party:'',senator:'John Fetterman / David McCormick',gov:'Josh Shapiro',capital:'Harrisburg'},notes:''};let storage=true;try{const old=JSON.parse(localStorage.getItem(KEY)||'null');if(old){S={...S,...old,profile:{...S.profile,...old.profile}};if(old.planVersion!==2){S.done=[];S.planVersion=2;S.profile.filed='2026-07-13'}}}catch(e){storage=false}function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){storage=false;$('#storageLabel').textContent='Прогресс только в этой сессии'}}
+const groups=[...new Set(bank.map(q=>q.group))];const nav=[['home','⌂','Главная'],['plan','▦','План на 8 недель'],['bank','≡','Банк вопросов'],['trainer','▣','Карточки и аудио'],['mock','◉','Пробное интервью'],['marriage','♡','Гражданство по браку'],['civics','★','История и устройство США'],['literacy','✎','Чтение и диктант'],['vocab','Aa','Словарь и фразы'],['progress','▥','Мой прогресс'],['docs','✓','Документы'],['guide','?','Советы и источники'],['settings','⚙','Настройки']];
+let page='home', deck=[],pos=0,reveal=false,listen=false,mode='all',group='all',session=null,lit=null,query='',showRu=false; const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}; const button=(label,action,cls='')=>`<button class="btn ${cls}" onclick="${action}">${label}</button>`;const heading=(h,p)=>`<h1 class="page">${h}</h1><p class="sub">${p}</p>`;const bar=(n,d)=>`<div class="bar"><i style="width:${d?Math.round(n/d*100):0}%"></i></div>`;const card=(h,p)=>`<div class="card"><h3>${h}</h3>${p}</div>`;const version=()=>S.profile.filed?(S.profile.filed<'2025-10-20'?2008:2025):2025;const format=()=>version()===2025?[20,12]:[10,6];const cbank=()=>[...civics,...dynamic.map(([key,en])=>({id:'d-'+key,en,answer:S.profile[key]||'Уточните актуальный ответ в настройках / USCIS.',group:'Civics',dynamic:key}))];const link=(url,label)=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;const official='https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test';function go(p){if(p==='trainer'&&!deck.length&&mode==='all'&&group==='all'&&!listen){deck=shuffle(bank);pos=0;}page=p;$('.nav').classList.remove('open');render();window.scrollTo(0,0)}function render(){ $('#nav').innerHTML=nav.map(([id,ico,label])=>`<button class="${page===id?'active':''}" onclick="go('${id}')"><span>${ico}</span>${label}</button>`).join('');$('#crumb').textContent='Личный кабинет / '+nav.find(x=>x[0]===page)[2];$('#app').innerHTML=({home,plan:planPage,bank:bankPage,trainer:trainerPage,mock:mockPage,marriage,civics:civicsPage,literacy,vocab:vocabPage,progress,docs:docsPage,guide,settings})[page]();}
+function speak(t,rate=0.88){if(!('speechSynthesis' in window)){alert('Озвучивание не поддерживается браузером.');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=rate;let v=speechSynthesis.getVoices().find(v=>v.lang==='en-US');if(v)u.voice=v;speechSynthesis.speak(u)}function speakItem(id){const q=[...bank,...vocab,...cbank()].find(q=>q.id===id);if(q)speak(q.en)}function record(q,v){S.marks[q.id]={v,date:new Date().toISOString(),attempts:(S.marks[q.id]?.attempts||0)+1};save()}
+const requiredDone=()=>S.done.filter(i=>Number.isInteger(i)&&i>=0&&i<24&&i%3!==2).length;
+const optionalDone=()=>S.done.filter(i=>Number.isInteger(i)&&i>=0&&i<24&&i%3===2).length;
+function home(){let mastered=bank.filter(q=>S.marks[q.id]?.v===1).length;return `<div class="hero"><div class="eyebrow">Pennsylvania · Marriage-based naturalization</div><h1>DDN School — ваш путь к гражданству США</h1><p>Практикуйте английский, реальные вопросы N-400 и интервью с офицером. Учебный кабинет для двух сестёр: преподаватель и заявитель.</p><div class="row">${button('Начать тренировку','startDeck()')}${button('Пробное интервью',"go('mock')",'alt')}</div><span class="hero-dedication">FOR INNA</span></div><div class="grid">${card('Вопросы для интервью',`<div class="metric">${bank.length}</div><div class="small">EN / RU · освоено ${mastered}</div>${bar(mastered,bank.length)}`)}${card('План занятий',`<div class="metric">${requiredDone()}/16</div><div class="small">основных занятий · ${optionalDone()}/8 дополнительных</div>${bar(requiredDone(),16)}`)}${card('История тренировок',`<div class="metric">${S.history.length}</div><div class="small">завершённых сессий</div>${button('Открыть прогресс',"go('progress')",'alt sm')}`)}</div><h2>Выберите направление</h2><div class="grid two">${card('01 · Гражданство по браку','<p>История отношений, совместное проживание, гражданство супруга и документы.</p>'+button('Открыть раздел',"go('marriage')",'alt'))}${card('02 · Civics Test',`<p>Тренировка устных ответов. Версия ${version()} ${S.profile.filed?'':'(предварительно)'}. Официальные банки и данные Пенсильвании.</p>`+button('Практика',"go('civics')",'alt'))}${card('03 · Speaking & Listening','<p>Случайные карточки, озвучивание и режим повторения ошибок.</p>'+button('Тренироваться','startDeck()','alt'))}${card('04 · Reading & Writing','<p>Чтение вслух и диктанты с самопроверкой.</p>'+button('Начать',"go('literacy')",'alt'))}</div><div class="callout">${S.profile.filed?'Дата подачи: '+esc(S.profile.filed):'Укажите дату подачи N-400 в настройках, чтобы определить нужную версию Civics Test.'} ${button('Настройки',"go('settings')",'alt sm')}</div>`}
+function toggleList(key,i){let a=S[key];S[key]=a.includes(i)?a.filter(x=>x!==i):[...a,i];save();render()}function checklist(items,key){return items.map((x,i)=>`<label class="checkrow ${S[key].includes(i)?'done':''}"><input type="checkbox" ${S[key].includes(i)?'checked':''} onchange="toggleList('${key}',${i})"><span class="checktext">${esc(x)}</span></label>`).join('')}
+function planPage(){return heading('План на 8 недель','2 месяца · 2 основных занятия в неделю + третье по возможности · 60–75 минут.')+`<div class="card"><div class="row between"><b>Основные занятия: ${requiredDone()} из 16</b><span>${Math.round(requiredDone()/16*100)}%</span></div>${bar(requiredDone(),16)}<p>Дополнительные занятия: ${optionalDone()} из 8. Всего выполнено: ${requiredDone()+optionalDone()} из 24.</p><p><b>Структура 75 минут:</b> 5 мин приветствие · 25 мин N-400 · 10 мин лексика · 20 мин Civics · 5 мин чтение/письмо · 10 мин разбор. При необходимости сократите занятие до 60 минут.</p><p><b>Между встречами:</b> 10–15 минут самостоятельной практики в удобные дни: аудио, словарь, повторение Civics. Номера вопросов в плане относятся к официальному банку 2025 года: ${link('https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf','128 вопросов USCIS')}.</p></div><div class="card week">${weeks.map((w,wi)=>`<h3>Неделя ${wi+1}. ${esc(w[0])}</h3>${w[1].map((x,j)=>{let i=wi*3+j;return `<label class="checkrow ${S.done.includes(i)?'done':''}"><input type="checkbox" ${S.done.includes(i)?'checked':''} onchange="toggleList('done',${i})"><span class="checktext"><b>${j===2?'Дополнительное занятие':'Занятие '+(wi*2+j+1)}</b><br>${esc(x)}</span></label>`}).join('')}`).join('')}</div>`}
+function bankPage(){return heading('Банк вопросов','Вопросы для устной практики, не точная копия официальной N-400. Персональные ответы только по реальным фактам.')+`<div class="filter"><input class="field" placeholder="Поиск по английскому или русскому" value="${esc(query)}" oninput="query=this.value;fillBank()"><select class="field" onchange="group=this.value;fillBank()"><option value="all">Все темы</option>${groups.map(g=>`<option ${g===group?'selected':''}>${esc(g)}</option>`).join('')}</select></div><div class="row"><label><input type="checkbox" ${showRu?'checked':''} onchange="showRu=this.checked;fillBank()"> Показывать перевод</label>${button('Тренировать тему','startDeck(group)','alt')}</div><div class="card" id="bankList">${bankRows()}</div>`}function bankRows(){let q=query.toLowerCase(),a=bank.filter(x=>(group==='all'||group===x.group)&&(x.en+' '+x.ru).toLowerCase().includes(q));return `<p class="small">Найдено: ${a.length}</p>`+a.map(x=>`<div class="listrow"><div><b>${esc(x.en)}</b>${showRu?`<div class="small">${esc(x.ru)}</div>`:''}<div class="note">${esc(x.group)}</div></div>${button('▶',`speakItem('${x.id}')`,'alt sm')}</div>`).join('')}function fillBank(){$('#bankList').innerHTML=bankRows()}
+function startDeck(g='all',m='all'){group=g;mode=m;let a=g==='vocab'?vocab:g==='civics'?cbank():bank.filter(q=>g==='all'||q.group===g);if(m==='errors')a=a.filter(q=>S.marks[q.id]?.v===0);deck=shuffle(a);pos=0;reveal=false;go('trainer')}
+function trainerPage(){let q=deck[pos];return heading('Карточки и аудио','Преподаватель оценивает ответ. В режиме аудио вопрос скрыт до раскрытия.')+`<div class="filter"><select class="field" onchange="startDeck(this.value,mode)"><option value="all">Все вопросы N-400</option>${groups.map(g=>`<option ${g===group?'selected':''}>${esc(g)}</option>`).join('')}<option value="vocab" ${group==='vocab'?'selected':''}>Словарь</option><option value="civics" ${group==='civics'?'selected':''}>Civics</option></select><select class="field" onchange="startDeck(group,this.value)"><option value="all">Все карточки</option><option value="errors" ${mode==='errors'?'selected':''}>Только ошибки</option></select></div><div class="row">${button('Перемешать','startDeck(group,mode)','alt')}<label><input type="checkbox" ${listen?'checked':''} onchange="listen=this.checked;reveal=false;render()"> Только аудио</label></div>`+(q?`<div class="card" style="margin-top:15px"><div class="row between"><span class="step">${pos+1} / ${deck.length}</span><span class="pill">${esc(q.group)}</span></div>${bar(pos+1,deck.length)}<div class="flash"><div class="question">${listen&&!reveal?'Прослушайте вопрос':esc(q.en)}</div><div class="row" style="justify-content:center">${button('▶ Прослушать',`speakItem('${q.id}')`,'alt')}${button('Медленно',`speakSlow('${q.id}')`,'alt')}</div>${reveal?`<div class="translation">${esc(q.ru||'')}</div>${q.answer?`<div class="answer">${esc(q.answer)}</div>`:''}`:button('Показать вопрос / перевод / ответ','reveal=true;render()','alt')}</div><div class="row">${button('Нужно повторить','rateCard(0)','bad')}${button('Ответила правильно','rateCard(1)','good')}${button('Назад','move(-1)','alt')}${button('Пропустить','move(1)','alt')}</div></div>`:`<div class="card"><p>${deck.length?'Тренировка завершена.':'Нет карточек. Выберите тему или все вопросы.'}</p>${button('Начать заново','startDeck(group,mode)')}</div>`)}function speakSlow(id){let q=[...bank,...vocab,...cbank()].find(q=>q.id===id);if(q)speak(q.en,.7)}function move(d){pos=Math.max(0,Math.min(deck.length,pos+d));reveal=false;render()}function rateCard(v){record(deck[pos],v);if(pos===deck.length-1){S.history.unshift({kind:'Карточки',date:new Date().toLocaleString(),result:'Завершён набор '+deck.length});save()}move(1)}
+function marriage(){return heading('Гражданство по браку','Пенсильвания · стандартное основание INA 319(a), если применимо к её делу.')+`<div class="card"><h3>Что важно проверить</h3><p>Обычно требуется 3 года постоянного проживания в статусе LPR (предусмотрена возможность ранней подачи до 90 дней), 3 года проживания в супружеском союзе с гражданином США непосредственно до подачи, гражданство супруга в соответствующий период, не менее 18 месяцев физического присутствия в США за 3 года и выполнение остальных условий. Сохраняйте действительный брак и гражданство супруга до натурализации; при раздельном проживании или иных сложностях проверьте применимые правила с адвокатом.</p><p>${link('https://www.uscis.gov/policy-manual/volume-12-part-g-chapter-3','USCIS: основания для супругов')}</p>${button('Тренировать вопросы по браку',`startDeck(${JSON.stringify(groups.find(g=>g.includes('Marriage basis'))).replaceAll('"','&quot;')})`)}</div><h2>Что подготовить</h2><div class="grid two">${card('Хронология','<p>Знакомство → свадьба → начало совместной жизни → получение статуса LPR → подача N-400. Даты и реальные обстоятельства.</p>')}${card('Совместное проживание','<p>Адреса, аренда/ипотека, счета, налоговые декларации, страхование, семейные документы — только существующие доказательства.</p>')}${card('Дополнительные вопросы','<p>Работа супруга, родственники, предыдущие браки, поездки, изменения после подачи. Не придумывать и не заучивать вымышленную историю.</p>')}${card('Условная грин-карта','<p>Если I-751 ещё рассматривается, уточнить статус и уведомления USCIS; возможна связанная проверка. Наличие условной карты не предполагается автоматически.</p>')}</div><div class="card">${bank.filter(q=>q.group.includes('Marriage basis')).map(q=>`<div class="listrow"><div><b>${esc(q.en)}</b></div>${button('▶',`speakItem('${q.id}')`,'alt sm')}</div>`).join('')}</div>`}
+function startMock(){let take=(str,n)=>shuffle(bank.filter(q=>q.group.includes(str))).slice(0,n);let qs=[...take('Small talk',3),...take('Instructions',3),...take('Oath',2),...take('Personal',5),...take('Immigration',4),...take('Residence',3),...take('Employment',3),...take('Family',4),...take('Marriage basis',10),...take('Travel',4),...shuffle(bank.filter(q=>/Taxes|Voting|Security|Criminal|Character|Violations|Allegiance/.test(q.group))).slice(0,15),...take('Unexpected',3)];session={qs:qs.length?qs:shuffle(bank).slice(0,45),i:0,ok:0,bad:0,wrong:[],finished:false};go('mock')}
+function mockPage(){if(!session)return heading('Пробное интервью','Роль офицера: без подсказок, меняйте темп и добавляйте уточнения.')+`<div class="card"><h3>Сценарий N-400 · по браку</h3><p>Случайная подборка вопросов из биографии и семейного блока. Отдельно пройдите Civics и Reading/Writing; результат домашнего интервью не является решением USCIS.</p>${button('Начать интервью','startMock()')}</div>`;let q=session.qs[session.i];return heading('Пробное интервью','Оценивайте понимание и точность фактов, а не идеальную грамматику.')+(session.finished?`<div class="card"><h2>Результат: ${session.ok} / ${session.qs.length}</h2><p>Нужно повторить: ${session.bad}</p>${session.wrong.map(q=>`<p>${esc(q.en)}</p>`).join('')}${button('Новое интервью','startMock()')}${button('Перейти к Civics',"go('civics')",'alt')}</div>`:`<div class="card"><div class="row between"><span class="pill">${esc(q.group)}</span><span>${session.i+1} / ${session.qs.length}</span></div>${bar(session.i,session.qs.length)}<div class="flash"><div class="question">${esc(q.en)}</div>${button('▶ Озвучить',`speakItem('${q.id}')`,'alt')}<details><summary>Перевод для преподавателя</summary>${esc(q.ru)}</details></div><div class="row">${button('Нужна практика','mockRate(0)','bad')}${button('Ответ принят','mockRate(1)','good')}</div></div>`)}function mockRate(v){let q=session.qs[session.i];record(q,v);if(v)session.ok++;else{session.bad++;session.wrong.push(q)}session.i++;if(session.i>=session.qs.length){session.finished=true;S.history.unshift({kind:'Пробное интервью',date:new Date().toLocaleString(),result:`${session.ok}/${session.qs.length}`});save()}render()}
+let civicSession=null;function startCivic(){const [n,pass]=format();let a=cbank().filter(q=>!q.dynamic||S.profile[q.dynamic]);civicSession={qs:shuffle(a).slice(0,n),i:0,ok:0,bad:0,pass,n,shown:false,finished:false,wrong:[]};render()}function civicRate(v){let t=civicSession,q=t.qs[t.i];record(q,v);v?t.ok++:(t.bad++,t.wrong.push(q));t.i++;t.shown=false;if(t.ok>=t.pass||t.bad>t.n-t.pass||t.i>=t.qs.length){t.finished=true;S.history.unshift({kind:'Civics — тренировочный',date:new Date().toLocaleString(),result:`${t.ok} верно, ${t.bad} ошибок`});save()}render()}
+function civicsPage(){let [n,pass]=format(),t=civicSession;return heading('Civics Test','Устный экзамен: история и устройство США. Ответы произносятся вслух.')+`<div class="card"><div class="row between"><b>Версия ${version()} ${S.profile.filed?'':'· предварительно'}</b><span class="pill">${pass} из ${n}</span></div><p>До 20.10.2025: 6 из 10 (100 вопросов). С 20.10.2025: 12 из 20 (128 вопросов). Для сестры по дате подачи 13.07.2026 применяется стандартная версия 2025, если нет специального исключения. Встроенный банк — ${civics.length} общих авторских тренировочных вопросов и ${dynamic.length} изменяемых вопросов, не полная официальная выборка. Для изучения точных формулировок используйте USCIS.</p><p>${link('https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf','Официальные 128 вопросов (2025)')} · ${link(official,'Другие материалы USCIS')} · ${link('https://www.uscis.gov/citizenship/testupdates','Актуальные ответы')}</p><div class="row">${button('Начать тренировочный экзамен','startCivic()')}${button('Все карточки Civics',"startDeck('civics')",'alt')}</div></div><div class="card" style="margin-top:15px"><h3>Pennsylvania</h3><p>Столица: <b>Harrisburg</b><br>Сенаторы: <b>${esc(S.profile.senator)}</b><br>Губернатор: <b>${esc(S.profile.gov)}</b><br>Представитель в Палате: <b>${esc(S.profile.rep||'Уточнить по адресу / ZIP')}</b></p><div class="small">Данные губернатора и сенаторов проверены 06.12.2026; перепроверьте перед интервью. ${link('https://www.senate.gov/states/PA/intro.htm','Senate')} · ${link('https://www.pa.gov/governor','Governor')} · ${link('https://www.house.gov/representatives/find-your-representative','Найти своего представителя')}</div>${button('Настроить изменяемые ответы',"go('settings')",'alt sm')}</div>`+(t?`<div class="card" style="margin-top:15px">${t.finished?`<h2>${t.ok>=t.pass?'Тренировочный тест пройден':'Нужно повторить'}</h2><p>${t.ok} верных · ${t.bad} неверных</p>${t.wrong.map(q=>`<p><b>${esc(q.en)}</b><br>${esc(q.answer)}</p>`).join('')}`:`<div class="row between"><span>Вопрос ${t.i+1} / ${t.n}</span><span>${t.ok} верно · ${t.bad} ошибок</span></div>${bar(t.i,t.n)}<div class="flash"><div class="question">${esc(t.qs[t.i].en)}</div>${button('▶ Озвучить',`speakItem('${t.qs[t.i].id}')`,'alt')}${t.shown?`<div class="answer">${esc(t.qs[t.i].answer)}</div>`:button('Показать эталонный ответ','civicSession.shown=true;render()','alt')}</div><div class="row">${button('Неверно','civicRate(0)','bad')}${button('Верно','civicRate(1)','good')}</div>`}</div>`:'')}
+function startLit(kind){lit={kind,qs:shuffle(kind==='reading'?reading:writing).slice(0,3),i:0,shown:false,finished:false,typed:''};render()}function literacy(){return heading('Reading & Writing','Прочитайте одно из трёх предложений или напишите одно из трёх под диктовку. Проверяет преподаватель.')+`<div class="grid two">${card('Reading Test','<p>Чтение вслух, не показывайте заранее.</p>'+button('Начать чтение',"startLit('reading')"))}${card('Writing Test','<p>Озвучивание браузером, текст скрыт.</p>'+button('Начать диктант',"startLit('writing')"))}</div>`+(lit?`<div class="card">${lit.finished?`<h2>${lit.passed?'Упражнение пройдено':'Повторите упражнение'}</h2>`:`<div class="row between"><b>${lit.kind==='reading'?'Reading':'Writing'}</b><span>${lit.i+1} / 3</span></div><div class="flash">${lit.kind==='reading'?`<div class="question">${esc(lit.qs[lit.i])}</div>`:`<div class="question">Прослушайте и напишите</div>${button('▶ Диктант','speak(lit.qs[lit.i],.8)','alt')}<textarea class="field" rows="3" placeholder="Type what you hear…" oninput="lit.typed=this.value">${esc(lit.typed)}</textarea>${lit.shown?`<div class="answer">${esc(lit.qs[lit.i])}</div><div>${normalize(lit.typed)===normalize(lit.qs[lit.i])?'Текст совпадает':'Сравните с образцом; оцените смысл и допустимые ошибки.'}</div>`:button('Сравнить с образцом','lit.shown=true;render()','alt')}`}</div><div class="row">${button('Не принято','litRate(false)','bad')}${button('Принято','litRate(true)','good')}</div>`}</div>`:'')+`<p class="small">Примеры составлены для практики; официальные словари чтения и письма: ${link(official,'USCIS')}.</p>`}function normalize(s){return s.toLowerCase().replace(/[^a-z0-9 ]/g,'').trim().replace(/\s+/g,' ')}function litRate(v){if(v||lit.i===2){lit.finished=true;lit.passed=v;S.history.unshift({kind:lit.kind,date:new Date().toLocaleString(),result:v?'Принято':'Повторить'});save()}else{lit.i++;lit.typed='';lit.shown=false}render()}
+function vocabPage(){return heading('Словарь и фразы','Объясняйте слова простым английским. Просить повторить вопрос допустимо.')+`<div class="row">${button('Карточки слов',"startDeck('vocab')")}</div><h2>Юридическая лексика</h2><div class="card">${vocab.map(q=>`<div class="listrow"><div><b>${esc(q.en)}</b> — ${esc(q.ru)}<div class="small">${esc(q.answer)}</div></div>${button('▶',`speakItem('${q.id}')`,'alt sm')}</div>`).join('')}</div><h2>Фразы для интервью</h2><div class="card">${phrases.map(([en,ru],i)=>{return `<div class="listrow"><div><b>${esc(en)}</b><div class="small">${esc(ru)}</div></div><button class="btn alt sm" onclick="speak(this.parentElement.querySelector('b').textContent)">▶</button></div>`}).join('')}</div>`}
+function progress(){let n=S.scores.reduce((a,b)=>a+b,0),bad=[...bank,...vocab,...cbank()].filter(q=>S.marks[q.id]?.v===0);return heading('Оценка и прогресс','Домашняя шкала, не официальная оценка USCIS.')+`<div class="grid two">${card('Итоговая оценка',`<div class="metric" id="scoreTotal">${n}/100</div>${bar(n,100)}<div id="scoreFields">${criteria.map(([k,m],i)=>`<div class="row between"><span>${k}</span><b id="sc${i}">${S.scores[i]}/${m}</b></div><input class="range" type="range" min="0" max="${m}" value="${S.scores[i]}" oninput="score(${i},this.value)">`).join('')}</div>`)}${card('Работа над ошибками',`<div class="metric">${bad.length}</div><p>Последняя оценка карточки сохраняется.</p>${button('Ошибки N-400',"startDeck('all','errors')")}${button('Ошибки Civics',"startDeck('civics','errors')",'alt')}<div class="history">${bad.map(q=>`<p>${esc(q.en)}</p>`).join('')}</div>`)}</div><div class="card"><h3>История занятий</h3>${S.history.length?S.history.map(h=>`<div class="listrow"><div><b>${esc(h.kind)}</b><div class="small">${esc(h.date)}</div></div>${esc(h.result)}</div>`).join(''):'Пока нет завершённых занятий.'}</div><div class="card" style="margin-top:15px"><h3>Заметки преподавателя</h3><textarea class="field" rows="6" oninput="S.notes=this.value;save()" placeholder="Слова и вопросы для повторения; не вводите конфиденциальные данные">${esc(S.notes)}</textarea></div>`}function score(i,v){S.scores[i]=+v;save();$('#sc'+i).textContent=v+'/'+criteria[i][1];$('#scoreTotal').textContent=S.scores.reduce((a,b)=>a+b,0)+'/100';$('#scoreTotal').nextElementSibling.firstChild.style.width=S.scores.reduce((a,b)=>a+b,0)+'%'}
+function docsPage(){return heading('Документы','Список ориентировочный: сверяйте с уведомлением USCIS и обстоятельствами дела.')+`<div class="card"><b>${S.docs.length} / ${docs.length}</b>${bar(S.docs.length,docs.length)}${checklist(docs,'docs')}</div><div class="callout">При натурализации по браку особое внимание: свидетельство о браке, доказательства гражданства супруга, прекращения прежних браков и совместной жизни. Не отправляйте документы в этот учебный сайт.</div>`}
+function settings(){return heading('Настройки','Пенсильвания · основание по браку. Данные хранятся в браузере, не на сервере.')+`<div class="card"><h3>Дата подачи N-400</h3><label>Дата подачи <input class="field" type="date" value="${esc(S.profile.filed)}" onchange="setProfile('filed',this.value);civicSession=null;render()"></label><p>Версия: <b>${version()}</b> ${S.profile.filed?'':'(предварительно)'}</p><label>Дата интервью (необязательно)<input class="field" type="date" value="${esc(S.profile.interview)}" onchange="setProfile('interview',this.value)"></label></div><div class="card" style="margin-top:15px"><h3>Ответы, зависящие от даты и округа</h3><p>Проверьте на ${link('https://www.uscis.gov/citizenship/testupdates','USCIS')} и ${link('https://www.house.gov/representatives/find-your-representative','House.gov')}. Неизвестные ответы исключаются из случайного тренировочного экзамена.</p>${dynamic.map(([k,q])=>`<label class="small" style="display:block;margin-top:12px">${esc(q)}<input class="field" value="${esc(S.profile[k])}" onchange="setProfile('${k}',this.value);civicSession=null"></label>`).join('')}</div><div class="card" style="margin-top:15px"><h3>Резервная копия</h3><p>Экспортируйте прогресс для переноса в другой браузер. Импортируйте только резервную копию личного кабинета Инны. Не храните SSN, A-number, полные адреса и документы.</p><div class="row">${button('Экспорт JSON','exportData()','alt')}<label class="btn alt">Импорт JSON<input type="file" accept=".json,application/json" class="hidden" onchange="importData(this)"></label>${button('Сбросить прогресс','resetData()','bad')}</div></div>`}function setProfile(k,v){S.profile[k]=v;save()}function exportData(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({...S,studentEdition:true},null,2)],{type:'application/json'}));a.download='ddn-school-inna-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}function importData(el){let f=el.files[0];if(!f)return;f.text().then(x=>{let v=JSON.parse(x);if(v.studentEdition!==true)throw Error();if(!Array.isArray(v.done)||!Array.isArray(v.docs)||!Array.isArray(v.history)||!Array.isArray(v.scores)||v.scores.length!==criteria.length||!v.marks||!v.profile)throw Error();S={...S,...v,profile:{...S.profile,...v.profile}};if(v.planVersion!==2){S.done=[];S.planVersion=2;S.profile.filed='2026-07-13'}save();render()}).catch(()=>alert('Не удалось импортировать файл прогресса.'))}function resetData(){if(confirm('Удалить отметки, историю, баллы и заметки?')){S.done=[];S.docs=[];S.marks={};S.history=[];S.scores=criteria.map(()=>0);S.notes='';save();render()}}
+function guide(){return heading('Советы и официальные источники','Учебная имитация интервью USCIS, а не юридическая консультация.')+`<div class="card"><h3>Структура интервью</h3><p>Приветствие → инструкции → присяга говорить правду → проверка N-400 и разговорного английского → Civics → чтение и письмо → проверка изменений и дальнейшие действия. Порядок может различаться.</p><h3>Как тренировать</h3><ol><li>Сначала ответь вслух без перевода и подсказок.</li><li>Меняйте порядок и формулировки; например, What do you do? / What is your occupation?</li><li>Задавайте уточнения: Where? Since when? For how long? And before that?</li><li>Проверяйте даты, числа, буквы и понимание слова ever.</li><li>Иногда называйте неверную дату для тренировки исправлений.</li><li>Ответы на вопросы N-400 — строго правдивые, не заученные Yes/No.</li><li>Не требуйте идеальной грамматики; короткий понятный ответ лучше длинного.</li><li>Учите просить повторить или переформулировать вопрос.</li><li>Используйте копию реально поданной N-400, учитывайте изменения после подачи.</li><li>На контрольном интервью не поправляйте сразу; разбирайте ошибки после.</li><li>Тренируйтесь с другим голосом и скоростью, иногда с другим человеком.</li><li>Записывайте занятия только с её согласия.</li><li>Проверяйте все обязательные части, даже при высоком домашнем балле.</li></ol><h3>В день интервью</h3><p>Приходите с учётом времени на проверку безопасности. Возьмите уведомление и документы. Не угадывайте ответы, особенно о налогах, правонарушениях и иммиграции. Если не помните точную дату, скажите об этом и попросите сверить документ. При несданной части теста обычно дают повторную попытку через 60–90 дней при отсутствии иных оснований для отказа. Есть возрастные и медицинские исключения — проверьте применимость.</p><p>Длительные поездки, налоговые проблемы, аресты, возможное нарушение иммиграционных правил или сложности с браком — повод обсудить дело с иммиграционным адвокатом до интервью.</p></div><h2>Официальные ссылки</h2><div class="card">${[['https://www.uscis.gov/n-400','N-400 и инструкции'],[official,'Официальные банки Civics и материалы чтения/письма'],['https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test','Интервью и тест'],['https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2','English and Civics Testing'],['https://www.uscis.gov/policy-manual/volume-12-part-g-chapter-3','Naturalization for spouses'],['https://www.uscis.gov/citizenship/testupdates','Test updates'],['https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test/naturalization-oath-of-allegiance-to-the-united-states-of-america','Oath of Allegiance']].map(([u,l])=>`<p>${link(u,l)}</p>`).join('')}</div>`}
+// Student edition: independent progress, no pre-answer translations or keys.
+const topicName=g=>g==='Vocabulary'?'Словарь':g==='Civics'?'История и устройство США':g.split(' / ')[0];
+const availableCivics=()=>cbank().filter(q=>!q.dynamic||S.profile[q.dynamic]);
+const litItems=(kind)=> (kind==='reading'?reading:writing).map((en,i)=>({id:kind+'-'+i,en}));
+const audioBank=()=>bank.map(q=>({...q,id:'audio-'+q.id}));
+const areas=()=>[['Интервью N-400',bank,'all'],['Аудирование',audioBank(),'audio'],['История и устройство США',availableCivics(),'civics'],['Юридическая лексика',vocab,'vocab'],['Чтение',litItems('reading'),'reading'],['Диктант',litItems('writing'),'writing']];
+function stats(items){let m=items.map(q=>S.marks[q.id]).filter(Boolean);let ok=m.filter(x=>x.v===1).length;return {total:items.length,seen:m.length,ok,bad:m.length-ok,attempts:m.reduce((a,x)=>a+(x.attempts||0),0)}}
+function overall(){return stats(areas().flatMap(x=>x[1]))}
+function record(q,v){if(!q)return;let old=S.marks[q.id]||{};S.marks[q.id]={v:Number(v),date:new Date().toISOString(),attempts:(old.attempts||0)+1,correct:(old.correct||0)+Number(v)};save()}
+function history(kind,result){S.history.unshift({kind,date:new Date().toLocaleString('ru-RU'),result});save()}
+function areaCards(){return areas().map(([name,items,k])=>{let a=stats(items);let act=['reading','writing'].includes(k)?`go('literacy');startLit('${k}')`:k==='audio'?"startAudio()":`startDeck('${k}')`;return card(name,`<div class="metric">${a.ok}<small> / ${a.total}</small></div><div class="small">Последний ответ верный · ${a.bad} на повторение</div>${bar(a.ok,a.total)}<p class="small">Выполнено ${a.seen} из ${a.total} · ${a.attempts} попыток</p>${button('Тренироваться',act,'alt sm')}`)}).join('')}
+function home(){let a=overall();return `<div class="hero"><div class="eyebrow">Пенсильвания · Гражданство по браку</div><h1>DDN School — ваш путь к гражданству США</h1><p>Инна, это твой личный учебный кабинет. Тренируйся самостоятельно, отвечай на английском и следи за своими результатами.</p><div class="row">${button('Начать тренировку','startDeck()')}${button('Аудирование','startAudio()','alt')}${button('Пробное интервью',"go('mock')",'alt')}</div><span class="hero-dedication">FOR INNA</span></div><h2>Мой прогресс</h2><div class="grid">${card('Общий прогресс',`<div class="metric">${Math.round(a.ok/a.total*100)}%</div>${bar(a.ok,a.total)}<div class="small">${a.ok} из ${a.total} заданий — последний ответ верный</div>`)}${card('Выполнено заданий',`<div class="metric">${a.seen}</div><div class="small">${a.ok} верно · ${a.bad} на повторение · ${a.attempts} попыток</div>${button('Работа над ошибками',"go('progress')",'alt sm')}`)}${card('План занятий',`<div class="metric">${requiredDone()}/16</div>${bar(requiredDone(),16)}<div class="small">${optionalDone()} из 8 дополнительных · ${S.history.length} завершённых тренировок</div>${button('Мой план',"go('plan')",'alt sm')}`)}</div><h2>Прогресс по направлениям</h2><div class="grid">${areaCards()}</div><div class="callout">Дата подачи N-400: ${esc(S.profile.filed)} · Экзамен ${version()} · Результаты — самооценка, не решение USCIS.</div>`}
+function bankPage(){return heading('Банк вопросов','Все вопросы на английском. Отвечай вслух, не угадывай и не придумывай факты.')+`<div class="filter"><input class="field" placeholder="Поиск по английскому тексту" value="${esc(query)}" oninput="query=this.value;fillBank()"><select class="field" onchange="group=this.value;fillBank()"><option value="all">Все темы</option>${groups.map(g=>`<option value="${esc(g)}" ${g===group?'selected':''}>${esc(topicName(g))}</option>`).join('')}</select></div><div class="row">${button('Тренировать тему','startDeck(groups.includes(group)?group:&#39;all&#39;)','alt')}${button('Только аудирование','startAudio(groups.includes(group)?group:&#39;all&#39;)','alt')}</div><div class="card" id="bankList">${bankRows()}</div>`}
+function bankRows(){let q=query.toLowerCase(),a=bank.filter(x=>(!groups.includes(group)||group===x.group)&&x.en.toLowerCase().includes(q));return `<p class="small">Найдено: ${a.length}</p>`+a.map(x=>`<div class="listrow"><div><b>${esc(x.en)}</b><div class="note">${esc(topicName(x.group))} · ${S.marks[x.id]?S.marks[x.id].v?'Верно':'Повторить':'Не выполнено'}</div></div>${button('▶',`speakItem('${x.id}')`,'alt sm')}</div>`).join('')}
+let deckCount=0,deckOK=0,deckBad=0;
+function startAudio(g='all',m='all'){listen=true;startDeck(g,m,true)}
+function startDeck(g='all',m='all',audio=false){if(!groups.includes(g)&&!['all','vocab','civics'].includes(g))g='all';group=g;mode=m;listen=audio;let a=g==='vocab'?vocab:g==='civics'?availableCivics():bank.filter(q=>g==='all'||q.group===g);if(m==='errors')a=a.filter(q=>S.marks[(audio&&g!=='vocab'&&g!=='civics'?'audio-':'')+q.id]?.v===0);if(m==='new')a=a.filter(q=>!S.marks[(audio&&g!=='vocab'&&g!=='civics'?'audio-':'')+q.id]);deck=shuffle(a);pos=0;reveal=false;deckCount=0;deckOK=0;deckBad=0;go('trainer')}
+function trainerPage(){let q=deck[pos];return heading('Карточки и аудирование','Ответь вслух на английском. Перевода нет. После ответа оцени себя; для фактических вопросов можно свериться с эталоном.')+`<div class="filter"><select class="field" onchange="startDeck(this.value,mode,listen)"><option value="all">Все вопросы N-400</option>${groups.map(g=>`<option value="${esc(g)}" ${g===group?'selected':''}>${esc(topicName(g))}</option>`).join('')}<option value="vocab" ${group==='vocab'?'selected':''}>Словарь</option><option value="civics" ${group==='civics'?'selected':''}>История и устройство США</option></select><select class="field" onchange="startDeck(group,this.value,listen)"><option value="all">Все карточки</option><option value="errors" ${mode==='errors'?'selected':''}>Только ошибки</option><option value="new" ${mode==='new'?'selected':''}>Ещё не выполненные</option></select></div><div class="row">${button('Перемешать','startDeck(group,mode,listen)','alt')}<label><input type="checkbox" ${listen?'checked':''} onchange="startDeck(group,mode,this.checked)"> Только аудио</label><span class="small">${deckOK} верно · ${deckBad} неверно</span></div>`+(q?`<div class="card" style="margin-top:15px"><div class="row between"><span class="step">${pos+1} / ${deck.length}</span><span class="pill">${esc(topicName(q.group))}</span></div>${bar(pos,deck.length)}<div class="flash"><div class="question">${listen&&!reveal?'Listen and answer aloud.':esc(q.en)}</div><div class="row" style="justify-content:center">${button('▶ Прослушать',`speakItem('${q.id}')`,'alt')}${button('Медленно',`speakSlow('${q.id}')`,'alt')}</div>${reveal?(q.answer?`<div class="answer">${esc(q.answer)}</div>`:'<div class="small">Сверь ответ с реальными фактами своей биографии.</div>'):button('Я ответила — проверить','reveal=true;render()','alt')}</div><div class="row">${button('Неправильно','rateCard(0)','bad')}${button('Правильно','rateCard(1)','good')}${button('Пропустить','move(1)','alt')}${button('Закончить тренировку','finishDeck()','alt')}</div></div>`:`<div class="card"><h3>${deck.length?'Тренировка завершена':'Нет карточек для выбранного режима'}</h3><p>${deckOK} верно · ${deckBad} неверно</p>${button('Начать заново','startDeck(group,mode,listen)')}${button('На главную',"go('home')",'alt')}</div>`)}
+function rateCard(v){let q=deck[pos];if(!q)return;record({...q,id:listen&&group!=='vocab'&&group!=='civics'?'audio-'+q.id:q.id},v);deckCount++;v?deckOK++:deckBad++;move(1)}
+function move(d){pos=Math.max(0,Math.min(deck.length,pos+d));reveal=false;if(pos===deck.length&&deckCount)finishDeck(false);render()}
+function finishDeck(leave=true){if(deckCount){history(listen?'Аудирование':'Карточки',`${deckOK} верно, ${deckBad} неверно`);deckCount=0}pos=deck.length;if(leave)go('home')}
+function mockPage(){if(!session)return heading('Пробное интервью','Самостоятельная имитация интервью: отвечай вслух, без перевода и подсказок.')+`<div class="card"><h3>Сценарий N-400 · по браку</h3><p>Случайные вопросы по всем основным темам. После каждого ответа оцени, поняла ли ты вопрос и правильно ли ответила. Затем отдельно пройди Civics, чтение и диктант.</p>${button('Начать интервью','startMock()')}</div>`;let q=session.qs[session.i];return heading('Пробное интервью','Говори на английском. Ответы должны быть правдивыми.')+(session.finished?`<div class="card"><h2>Результат: ${session.ok} / ${session.qs.length}</h2><p>На повторение: ${session.bad}</p>${session.wrong.map(q=>`<p>${esc(q.en)}</p>`).join('')}${button('Новое интервью','startMock()')}${button('Перейти к экзамену',"go('civics')",'alt')}</div>`:`<div class="card"><div class="row between"><span class="pill">${esc(topicName(q.group))}</span><span>${session.i+1} / ${session.qs.length}</span></div>${bar(session.i,session.qs.length)}<div class="flash"><div class="question">${session.audio?'Listen and answer aloud.':esc(q.en)}</div>${button('▶ Озвучить',`speakItem('${q.id}')`,'alt')}<label><input type="checkbox" ${session.audio?'checked':''} onchange="session.audio=this.checked;render()"> Только аудио</label></div><div class="row">${button('Неправильно','mockRate(0)','bad')}${button('Правильно','mockRate(1)','good')}</div></div>`)}
+function mockRate(v){let q=session.qs[session.i];record(q,v);if(session.audio)record({...q,id:'audio-'+q.id},v);v?session.ok++:(session.bad++,session.wrong.push(q));session.i++;if(session.i>=session.qs.length){session.finished=true;history('Пробное интервью',`${session.ok}/${session.qs.length}`)}render()}
+function civicsPage(){let [n,pass]=format(),t=civicSession;let intro=heading('История и устройство США','Ответь на английском вслух. Эталонный ответ открывается только для проверки после твоего ответа.');if(!t||t.finished)return intro+`<div class="card"><h3>Экзамен ${version()} · ${pass} из ${n}</h3><p>Встроенный тренировочный банк: ${availableCivics().length} доступных вопросов. Это не полный официальный перечень. Неизвестные изменяемые ответы исключаются.</p><p>${link(official,'Официальные материалы USCIS')} · ${link('https://www.uscis.gov/citizenship/testupdates','Актуальные ответы')}</p><div class="row">${button('Начать экзамен','startCivic()')}${button('Карточки',"startDeck('civics')",'alt')}${button('Повторить ошибки',"startDeck('civics','errors')",'alt')}</div></div>`+(t?`<div class="card" style="margin-top:15px"><h2>${t.ok>=t.pass?'Тренировочный тест пройден':'Нужно повторить'}</h2><p>${t.ok} верно · ${t.bad} неверно</p>${t.wrong.map(q=>`<p><b>${esc(q.en)}</b><br>${esc(q.answer)}</p>`).join('')}</div>`:'');let q=t.qs[t.i];return intro+`<div class="card"><div class="row between"><span>Вопрос ${t.i+1} / ${t.n}</span><span>${t.ok} верно · ${t.bad} неверно</span></div>${bar(t.i,t.n)}<div class="flash"><div class="question">${esc(q.en)}</div>${button('▶ Озвучить',`speakItem('${q.id}')`,'alt')}${t.shown?`<div class="answer">${esc(q.answer)}</div>`:button('Я ответила — проверить','civicSession.shown=true;render()','alt')}</div><div class="row">${button('Неправильно','civicRate(0)','bad')}${button('Правильно','civicRate(1)','good')}</div></div>`}
+function startLit(kind,errors=false){let items=litItems(kind);if(errors)items=items.filter(q=>S.marks[q.id]?.v===0);lit={kind,qs:shuffle(items).slice(0,3),i:0,shown:false,finished:!items.length,typed:'',ok:0,bad:0};render()}
+function literacy(){let t=lit;return heading('Чтение и диктант','Читай вслух или записывай услышанное на английском. После выполнения оцени свой ответ.')+`<div class="grid two">${card('Чтение','<p>Прочитай предложение вслух. После чтения сравни произношение с аудио.</p>'+button('Начать чтение',"startLit('reading')")+' '+button('Ошибки',"startLit('reading',true)",'alt sm'))}${card('Диктант','<p>Прослушай предложение и напечатай его. Образец появится только после выполнения.</p>'+button('Начать диктант',"startLit('writing')")+' '+button('Ошибки',"startLit('writing',true)",'alt sm'))}</div>`+(t?`<div class="card">${t.finished?`<h2>${!t.qs.length?'Нет заданий для повторения':t.ok?'Упражнение завершено':'Нужно повторить'}</h2><p>${t.ok} верно · ${t.bad} неверно</p>`:`<div class="row between"><b>${t.kind==='reading'?'Чтение':'Диктант'}</b><span>${t.i+1} / ${t.qs.length}</span></div><div class="flash">${t.kind==='reading'?`<div class="question">${esc(t.qs[t.i].en)}</div>${t.shown?button('▶ Сравнить произношение','speak(lit.qs[lit.i].en)','alt'):button('Я прочитала — проверить','lit.shown=true;render()','alt')}`:`<div class="question">Listen and write.</div>${button('▶ Прослушать','speak(lit.qs[lit.i].en,.88)','alt')}<textarea class="field" rows="3" lang="en" spellcheck="false" autocorrect="off" autocomplete="off" autocapitalize="off" ${t.shown?'readonly':''} placeholder="Type what you hear…" oninput="lit.typed=this.value;document.getElementById('compare').disabled=!this.value.trim()">${esc(t.typed)}</textarea>${t.shown?`<div class="answer">${esc(t.qs[t.i].en)}</div><div>${normalize(t.typed)===normalize(t.qs[t.i].en)?'Текст совпадает':'Есть различия — сравни свой текст с образцом.'}</div>`:`<button id="compare" class="btn alt" ${t.typed.trim()?'':'disabled'} onclick="lit.shown=true;render()">Я написала — проверить</button>`}`}</div><div class="row"><button class="btn bad" ${t.kind==='writing'&&!t.shown?'disabled':''} onclick="litRate(false)">Неправильно</button><button class="btn good" ${t.kind==='writing'&&!t.shown?'disabled':''} onclick="litRate(true)">Правильно</button></div>`}</div>`:'')+`<p class="small">Примеры для практики; официальные словари: ${link(official,'USCIS')}.</p>`}
+function litRate(v){let t=lit;record(t.qs[t.i],v);v?t.ok++:t.bad++;t.i++;t.typed='';t.shown=false;if(t.i>=t.qs.length){t.finished=true;history(t.kind==='reading'?'Чтение':'Диктант',`${t.ok} верно, ${t.bad} неверно`)}render()}
+function vocabPage(){return heading('Словарь и фразы','Объясни каждое слово простым английским. Определения доступны после ответа в карточках.')+`<div class="row">${button('Тренировать слова',"startDeck('vocab')")}${button('Повторить ошибки',"startDeck('vocab','errors')",'alt')}</div><h2>Юридическая лексика</h2><div class="card">${vocab.map(q=>`<div class="listrow"><b>${esc(q.en)}</b>${button('▶',`speakItem('${q.id}')`,'alt sm')}</div>`).join('')}</div><h2>Фразы для интервью</h2><div class="card">${phrases.map(([en])=>`<div class="listrow"><b>${esc(en)}</b><button class="btn alt sm" onclick="speak(this.parentElement.querySelector('b').textContent)">▶</button></div>`).join('')}</div>`}
+function progress(){let a=overall();return heading('Мой прогресс','Результаты основаны на твоей самооценке. Повторяй задания, в которых ошиблась.')+`<div class="grid">${card('Освоено',`<div class="metric">${Math.round(a.ok/a.total*100)}%</div>${bar(a.ok,a.total)}<p>${a.ok} из ${a.total} заданий</p>`)}${card('На повторение',`<div class="metric">${a.bad}</div><p>Последняя отметка — неверно</p>`)}${card('Попыток',`<div class="metric">${a.attempts}</div><p>${a.seen} разных заданий выполнено</p>`)}</div><div class="grid two">${areas().map(([name,items,k])=>{let a=stats(items);let act=k==='audio'?"startAudio('all','errors')":['reading','writing'].includes(k)?`go('literacy');startLit('${k}',true)`:`startDeck('${k}','errors')`;return card(name,`${bar(a.ok,a.total)}<p>${a.ok} верно · ${a.bad} на повторение · ${a.total-a.seen} ещё не выполнено</p>${button('Повторить ошибки',act,'alt sm')}<div class="history">${items.filter(q=>S.marks[q.id]?.v===0).map(q=>`<p>${k==='writing'?'Диктант № '+(writing.indexOf(q.en)+1):esc(q.en)}</p>`).join('')}</div>`) }).join('')}</div><div class="card"><h3>История занятий</h3>${S.history.length?S.history.map(h=>`<div class="listrow"><div><b>${esc(h.kind)}</b><div class="small">${esc(h.date)}</div></div>${esc(h.result)}</div>`).join(''):'Пока нет завершённых тренировок.'}</div><div class="card" style="margin-top:15px"><h3>Мои заметки</h3><textarea class="field" rows="5" oninput="S.notes=this.value;save()" placeholder="Что нужно повторить (без конфиденциальных данных)">${esc(S.notes)}</textarea></div>`}
+
+bank.forEach(q=>delete q.ru);vocab.forEach(q=>delete q.ru);
+render();save();
+
+</script></body></html>
